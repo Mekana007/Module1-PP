@@ -23,8 +23,19 @@ else:
 
 ## Output
 
-<!-- Insert output screenshot here -->
+## Output
 
+**Test Case 1**
+```
+24
+EVEN
+```
+
+**Test Case 2**
+```
+17
+ODD
+```
 ## Result
 
 Thus, the Python program to check whether the given number is even or odd using conditional statements was executed successfully.
