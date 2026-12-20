@@ -13,6 +13,18 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
+```python
+a = int(input())
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+```
+
 ## Output
 
+<!-- Insert output screenshot here -->
+
 ## Result
+
+Thus, the Python program to check whether the given number is even or odd using conditional statements was executed successfully.
